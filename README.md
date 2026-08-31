@@ -1,3 +1,5 @@
+
+
 # 小程序功能结构
 
 ## 一、	用户端	
@@ -72,6 +74,8 @@
 
 已经实现支付接口，可商用、可毕设
 
+部署云函数：macOS/Linux 在项目根目录执行 `sh ./uploadCloudFunction.sh`，Windows 执行 `./uploadCloudFunction.bat`。
+
 正在打造本小程序的开发教学：从0到1微信小程序点单开发
 
 需要搭建部署同款的兄弟可以添加微：A2020brave
@@ -90,13 +94,9 @@
 
 
 
-
-
 <img src="images/06.jpg" alt="06" style="zoom: 25%; float: left;" /><img src="images/05.jpg" alt="05" style="zoom: 25%; float: left;" />
 
 <img src="images/07.jpg" alt="07" style="zoom: 25%; float: left;" /><img src="images/08.jpg" alt="08" style="zoom: 25%; float: left;" />
-
-
 
 
 
